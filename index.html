@@ -25,7 +25,7 @@
         <a href="#path">Path</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn-header" href="files/Lucas_Resume.pdf?v=20260724" target="_blank" rel="noreferrer">Résumé PDF</a>
+      <a class="btn-header" href="files/Lucas_Resume.pdf?v=20261221" target="_blank" rel="noreferrer">Résumé PDF</a>
     </div>
   </header>
 
@@ -38,7 +38,7 @@
           M.S. Data Science student at NYU. I work at the intersection of statistics, machine learning, and engineering—benchmarks, inference, and full-stack tools.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="files/Lucas_Resume.pdf?v=20260724" target="_blank" rel="noreferrer">Download résumé</a>
+          <a class="btn-primary" href="files/Lucas_Resume.pdf?v=20261221" target="_blank" rel="noreferrer">Download résumé</a>
           <a class="btn-ghost" href="https://github.com/lucasstranger1" target="_blank" rel="noreferrer">GitHub</a>
           <a class="btn-ghost" href="https://www.linkedin.com/in/lucas-yao001/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
@@ -86,7 +86,7 @@
             I am an M.S. Data Science student at <strong style="color: var(--text);">New York University</strong> (expected May 2027) with a B.S. in Computer Science &amp; Information Security and a mathematics minor from <strong style="color: var(--text);">John Jay College (CUNY)</strong>, May 2025.
           </p>
           <p>
-            Recent work spans distributed recommender systems on Spark, controlled ML benchmarks for building energy, and a multimodal math benchmark (MathLABS). Outside the terminal: volleyball, pickleball, and trails.
+            Recent work spans procurement collusion detection for the UNDP, LLM and cognitive modeling benchmarks, and grounded LangGraph knowledge-graph agents. Outside the terminal: volleyball, pickleball, and trails.
           </p>
         </div>
       </div>
@@ -100,60 +100,58 @@
       <h2>Tools I reach for</h2>
       <p class="projects-intro">Ordered for how I actually build: from raw tables to deployed interfaces.</p>
       <div class="skill-cloud reveal">
-        <span class="skill-pill"><strong>Python</strong> · pandas · scikit-learn</span>
-        <span class="skill-pill"><strong>Spark</strong> · MLlib · ALS · MinHash LSH</span>
-        <span class="skill-pill"><strong>Big data</strong> · HDFS · Parquet · Dataproc</span>
-        <span class="skill-pill"><strong>ML</strong> · trees · LSTM · ablation</span>
-        <span class="skill-pill"><strong>Stats</strong> · ranking metrics · evaluation</span>
-        <span class="skill-pill"><strong>SQL</strong> · MySQL · SQLite</span>
-        <span class="skill-pill"><strong>MongoDB</strong> · JSON pipelines</span>
-        <span class="skill-pill"><strong>APIs</strong> · REST · model routers</span>
-        <span class="skill-pill"><strong>Streamlit</strong> · Django</span>
-        <span class="skill-pill"><strong>Git</strong> · Linux · VS Code</span>
+        <span class="skill-pill"><strong>Python</strong> · pandas · NumPy · scikit-learn</span>
+        <span class="skill-pill"><strong>ML</strong> · Isolation Forest · Louvain · LLM eval</span>
+        <span class="skill-pill"><strong>AI Agents</strong> · LangGraph · Claude · RAG</span>
+        <span class="skill-pill"><strong>Search &amp; Graphs</strong> · Neo4j · Qdrant · BM25</span>
+        <span class="skill-pill"><strong>Big data</strong> · Spark MLlib · HDFS · Parquet</span>
+        <span class="skill-pill"><strong>Databases</strong> · SQL · PostgreSQL · MongoDB Atlas</span>
+        <span class="skill-pill"><strong>Backend</strong> · FastAPI · Django · REST APIs</span>
+        <span class="skill-pill"><strong>Infra</strong> · Kubernetes · Git · Linux</span>
       </div>
     </section>
 
     <section id="projects">
       <p class="section-label">Projects</p>
       <h2>Selected work</h2>
-      <p class="projects-intro">Aligned with the Fall 2026 résumé: big-data recommender systems, controlled ML experiments, and multimodal evaluation. Older builds live in the archive.</p>
+      <p class="projects-intro">Aligned with the latest résumé: procurement anomaly detection, cognitive LLM evaluation, and grounded agentic systems. Earlier builds live in the archive.</p>
 
       <div class="project-grid">
         <article class="project-card reveal">
-          <h3>Goodreads RecSys &amp; Market Segmentation</h3>
-          <p class="project-meta">Big Data Capstone · Spark · Jan–May 2026</p>
-          <p>876K users / 223M rows on HDFS Dataproc (CSV → Parquet). MinHash LSH for top-100 book similarity pairs; ALS with Spark MLlib ranking metrics and implicit signals (is_read, is_reviewed).</p>
+          <h3>Honeysuckle: Detecting Collusive Vendor Networks</h3>
+          <p class="project-meta">UNDP OAI Capstone · Python, Louvain, Isolation Forest · Fall 2026</p>
+          <p>Built the staff–vendor temporal anomaly lane (7/30-day rolling windows, date diagnostics, timing scores) and 5 supplier rules for a 34-sensor registry across 132,528 invoice/PO records (7,873 pairs). Surfaced 5 of 10 confirmed suppliers in the top 50 of 4,221 vendors vs. 0 of 50 for spend or volume baselines.</p>
         </article>
 
         <article class="project-card reveal">
-          <h3>Predicting Building Energy Consumption</h3>
-          <p class="project-meta">Controlled ML comparison · ASHRAE · Jan–May 2026</p>
-          <p>10 methods across 4 families on 20.2M rows with fixed features/splits. Feature ablation: lag/rolling drop hurt trees 400–615% vs. 8–12% for linear models. Global LSTM (168h lookback) over 970 meters ranked third overall.</p>
+          <h3>When Reasoning Changes What Is Worth Asking</h3>
+          <p class="project-meta">Computational Cognitive Modeling · Python, LLM Eval · Fall 2026</p>
+          <p>Co-authored a 3-study Mastermind evaluation comparing 6 language models against human players (1,320 matched-position and 100 free-play games per model), reconstructed a bounded cognitive model fitting 29 of 39 humans, and tested a reasoning prompt on Qwen3-32B across 360 preregistered pairs.</p>
           <div class="project-links">
-            <a href="files/Building_Energy_Consumption_Final_Report.pdf" target="_blank" rel="noreferrer">Final report</a>
+            <a href="https://github.com/Akhilesh-Vangala/When-Reasoning-Changes-What-Is-Worth-Asking-Bounded-Information-Seeking-in-Humans-Language-Models" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <h3>MathLABS</h3>
-          <p class="project-meta">Small data · MLLM benchmark · Sep–Dec 2025</p>
-          <p>400+ visual discrete-math items, MongoDB + Hugging Face pipeline, hybrid evaluator with Gemini and OpenRouter—nine VLMs on math MCQs.</p>
+          <h3>RegLens: Regulatory Knowledge Graphs &amp; Semantic Search</h3>
+          <p class="project-meta">Python, LangGraph, Neo4j, Qdrant, Claude · Fall 2026</p>
+          <p>Contributed to a LangGraph regulatory copilot over 2,371 paragraphs backing 97% of answers with verified verbatim quotes and 0 unsupported claims, paired with a deterministic 2,276-edge Neo4j citation graph and Qdrant retrieval benchmarking (0.76 Recall@5 vs. 0.24 BM25).</p>
           <div class="project-links">
-            <a href="files/MathLABS_Final_Report.pdf" target="_blank" rel="noreferrer">Final report</a>
+            <a href="https://github.com/Akhilesh-Vangala/reglens" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </article>
 
         <article class="project-card reveal">
-          <h3>BMCConnect</h3>
-          <p class="project-meta">Django · BMCC Technology Learning Community</p>
-          <p>Curriculum search, live chat, and analytics for ~1,500 CIS students.</p>
+          <h3>RelayOps: Agentic AI for Supply Chain Exceptions</h3>
+          <p class="project-meta">Python, LangGraph, FastAPI, PostgreSQL, Kubernetes · Fall 2026</p>
+          <p>Contributed to a read-only LangGraph operations agent resolving 12 of 12 scripted multi-system exception cases, bounded by hard execution caps (12 rounds, $0.50, 240s), deterministic policy checks, private-copy simulation, SHA-256 operator approval, and digest-keyed receipts (24/24 E2E checks, 109 tests).</p>
           <div class="project-links">
-            <a href="https://lucasyao111.pythonanywhere.com/" target="_blank" rel="noreferrer">Live site</a>
+            <a href="https://github.com/Akhilesh-Vangala/relayops" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </article>
       </div>
       <p class="projects-intro" style="margin-top: 2rem; margin-bottom: 0;">
-        <a href="projects.html">More projects &amp; lab archive →</a> — RateMyProfessor Analytics, PlantID, phishing NLP, Emotionfy, and coursework.
+        <a href="projects.html">More projects &amp; lab archive →</a> — Goodreads RecSys, Building Energy ML, MathLABS, BMCConnect, RateMyProfessor Analytics, and earlier coursework.
       </p>
     </section>
 
@@ -166,7 +164,7 @@
           <div class="timeline-item">
             <h4>M.S. Data Science · NYU</h4>
             <p class="when">New York, NY · expected May 2027</p>
-            <p>Coursework: intro DS, optimization &amp; linear algebra, learning from small data, ML, big data, advanced Python, visualization for ML, NLP.</p>
+            <p>Coursework: machine learning, computational cognitive modeling, big data, optimization &amp; linear algebra, advanced Python for data science, learning from small data, visualization for ML.</p>
           </div>
           <div class="timeline-item">
             <h4>B.S. CS &amp; Information Security · John Jay (CUNY)</h4>
@@ -176,6 +174,11 @@
         </div>
         <div class="timeline-col reveal">
           <h3>Experience &amp; programs</h3>
+          <div class="timeline-item">
+            <h4>Incoming Teaching Assistant &amp; Grader · NYU</h4>
+            <p class="when">Jan 2027 – May 2027</p>
+            <p>Advanced Python for Data Science: assignment grading, Python code reviews, and student office hours for graduate data workflows.</p>
+          </div>
           <div class="timeline-item">
             <h4>College Assistant · BMCC</h4>
             <p class="when">Sep 2023 – Dec 2023</p>
@@ -223,7 +226,7 @@
           <a href="mailto:lucasyao111@gmail.com">lucasyao111@gmail.com</a>
           <a href="https://github.com/lucasstranger1" target="_blank" rel="noreferrer">GitHub</a>
           <a href="https://www.linkedin.com/in/lucas-yao001/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="files/Lucas_Resume.pdf?v=20260724" target="_blank" rel="noreferrer">Résumé</a>
+          <a href="files/Lucas_Resume.pdf?v=20261221" target="_blank" rel="noreferrer">Résumé</a>
         </div>
       </div>
     </section>
